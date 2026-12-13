@@ -1,0 +1,11 @@
+earthengine-api
+geemap
+pysheds
+rasterio
+geopandas
+shapely
+numpy
+pandas
+matplotlib
+contextily
+requests

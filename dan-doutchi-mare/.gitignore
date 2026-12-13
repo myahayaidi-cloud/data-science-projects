@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.key
+OPENTOPO_KEY*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Données lourdes
+*.tif
+*.tiff
+*.hdf
+*.nc
+outputs/rasters/
+
+# OS
+.DS_Store
+Thumbs.db
